@@ -1,3 +1,4 @@
+require("dotenv").config({ path: "./src/config/.env" });
 const express = require("express");
 const connectDB = require("./config/database");
 const cors=require('cors')
@@ -31,4 +32,3 @@ connectDB()
     .catch((err) => {
         console.error("Database cannot be connected!!");
     });
-    
